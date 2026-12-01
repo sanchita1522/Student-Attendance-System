@@ -1,0 +1,5 @@
+opencv-contrib-python==4.10.0.84
+numpy>=1.26,<2.0
+pandas>=2.1
+matplotlib>=3.8
+Pillow>=10.0
